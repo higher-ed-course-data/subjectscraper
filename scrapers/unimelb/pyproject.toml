@@ -1,0 +1,10 @@
+[project]
+name = "unimelb"
+version = "0.1.0"
+description = "Scrape University of Melbourne subject handbook data"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "beautifulsoup4>=4.14.3",
+    "requests>=2.34.2",
+]

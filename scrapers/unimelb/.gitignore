@@ -1,0 +1,5 @@
+# Generated subject-page cache and consolidated CSV output
+output/
+
+# Timestamped output archives created when HARD_REFRESH is enabled
+output_*/
